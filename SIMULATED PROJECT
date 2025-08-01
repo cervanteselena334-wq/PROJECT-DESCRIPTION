@@ -1,0 +1,25 @@
+Proyecto Simulado – Pruebas Manuales a un Formulario de Registro
+
+Descripción del Proyecto:
+
+Este proyecto simulado tiene como objetivo demostrar el proceso de pruebas manuales aplicado a un formulario de registro web. El enfoque está basado en validar los diferentes escenarios que pueden presentarse al momento de que un usuario intente registrarse en una plataforma.
+Funcionalidad a probar:
+Formulario de registro de usuario con los siguientes campos:
+- Nombre
+- Correo electrónico
+- Contraseña
+- Confirmar contraseña
+- Aceptar términos y condiciones (checkbox)
+
+Objetivo de las pruebas:
+- Verificar que el formulario funcione correctamente con datos válidos.
+- Detectar posibles errores al ingresar datos inválidos o incompletos.
+- Validar las reglas de negocio básicas como coincidencia de contraseñas y formato correcto del correo electrónico.
+- Asegurar que el botón de registro esté habilitado solo si se completan todos los campos obligatorios.
+
+Documentos incluidos en este proyecto:
+- Casos de prueba diseñados en Excel.
+- Reportes de errores simulados en formato Word.
+- (Opcional) Capturas de pantalla de ejecución de pruebas.
+Motivación del proyecto:
+Este proyecto fue elegido por ser una funcionalidad común en la mayoría de las plataformas, lo que me permitió aplicar los fundamentos del testing manual en un flujo realista, útil y fácil de comprender para quienes revisen mi portafolio. Este proyecto forma parte de mi portafolio de QA manual en formación, y tiene el propósito de reflejar mis conocimientos sobre diseño de pruebas, análisis de validaciones y documentación de resultados.
